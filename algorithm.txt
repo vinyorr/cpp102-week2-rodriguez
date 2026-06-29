@@ -1,0 +1,31 @@
+Problem: "Create a logic design that asks for two numbers, adds them, and displays the
+sum."
+Algorithm
+Step 1: Start.
+Step 2: Ask the user to enter the first number. Store it as num1.
+Step 3: Ask the user to enter the second number. Store it as num2.
+Step 4: Compute sum = num1 + num2.
+Step 5: Display sum.
+Step 6: End.
+
+Problem: "Create a logic design that asks for three quiz scores, computes the average,
+and displays the result."
+Algorithm
+Step 1: Start.
+Step 2: Input the first quiz score (Score1).
+Step 3: Input the second quiz score (Score2).
+Step 4: Input the third quiz score (Score3).
+Step 5:Compute the average:
+     Average = (Score1 + Score2 + Score3) / 3
+Step 6: Display the average.
+Step 7: End.
+
+Problem: "Create a logic design that asks for a number and displays whether the number
+is even or odd."
+Algorithm
+Step 1: Start.
+Step 2: Input a number.
+Step 3: Divide the number by 2 and check the remainder.
+Step 4: If the remainder is 0, display "Even".
+Step 5: Otherwise, display "Odd".
+Step 6: End.

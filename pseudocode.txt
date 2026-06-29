@@ -1,0 +1,29 @@
+START
+    INPUT num1
+    INPUT num2
+    PROCESS sum = num1 + num2
+    DISPLAY sum
+END
+
+
+START
+    INPUT Score1
+    INPUT Score2
+    INPUT Score3
+
+    Average ← (Score1 + Score2 + Score3) / 3
+
+    OUTPUT "Average = ", Average
+END
+
+
+START
+
+INPUT Number
+
+IF Number MOD 2 = 0 THEN
+    OUTPUT "Even"
+ELSE
+    OUTPUT "Odd"
+END IF
+END
